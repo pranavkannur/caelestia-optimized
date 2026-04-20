@@ -12,7 +12,7 @@ Personal dotfile repository for my ASUS ROG/TUF machine running Arch Linux with 
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/conf.git ~/conf
+git clone https://github.com/pranavkannur/caelestia-optimized.git ~/conf
 cd ~/conf
 ```
 
